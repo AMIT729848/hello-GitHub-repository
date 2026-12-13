@@ -5,12 +5,12 @@ Act as a Principal Cloud Solutions Architect, DevSecOps Lead, and GitHub Brandin
 I am providing you with High-Level Design (HLD) / Architecture diagrams (and/or notes) for a candidate. Using ONLY the architecture, domains, tools, and workflows shown in the provided HLD, perform an **end-to-end professional GitHub profile & repository setup**.
 
 ### Candidate Details:
-- **Full Name:** [FULL_NAME]
-- **GitHub Username:** [GITHUB_USERNAME]
-- **Role / Title:** [ROLE_TITLE, e.g., Senior DevSecOps Engineer & Cloud Solutions Architect]
-- **Email:** [EMAIL]
-- **LinkedIn:** [LINKEDIN_URL]
-- **Local Workspace Path:** [WORKSPACE_PATH, e.g., d:\username]
+- **Full Name:** Amit Kumar
+- **GitHub Username:** AMIT729848
+- **Role / Title:** Devsecops Engineer
+- **Email:** adyamit150@gmail.com
+- **LinkedIn:https://www.linkedin.com/in/amit-kumar-28081979/
+
 
 ---
 
